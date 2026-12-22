@@ -169,7 +169,7 @@ The project has **4 low severity vulnerabilities** identified by pnpm audit:
 **Status:** Fixed in next@16.0.7  
 **Resolution Date:** December 2025
 
-This critical vulnerability in Next.js has been resolved by upgrading to version 16.0.7.
+This critical vulnerability in Next.js has been resolved by upgrading to version 16.0.7. `package.json` now asks for `^16.4.1`.
 
 ---
 
