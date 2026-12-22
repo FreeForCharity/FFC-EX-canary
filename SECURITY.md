@@ -434,7 +434,7 @@ The project currently has **4 low severity vulnerabilities** identified by pnpm 
   - Impact: Limited to development environment, does not affect production site
   - Fix available via `pnpm audit --fix` (may involve breaking changes to Lighthouse CI)
 
-**Good News**: The previously reported critical Next.js RCE vulnerability (GHSA-9qr9-h5gf-34mp) has been resolved. The project is now using next@16.0.7, which includes the security fix.
+**Good News**: The previously reported critical Next.js RCE vulnerability (GHSA-9qr9-h5gf-34mp) has been resolved. The project now requires next@^16.4.1, which includes the security fix.
 
 ### Monitoring and Updates
 
